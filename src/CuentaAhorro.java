@@ -30,6 +30,12 @@ public class CuentaAhorro {
         }
     }
 
+    /**
+     * Retira dinero de la cuenta.
+     * * @param cantidad Cuánto dinero quieres sacar.
+     * @return El saldo que queda después de sacar el dinero.
+     * @see #ingresar(double)
+     */
     public double retirar(double cantidad) {
         if (cantidad <= saldo) {
             this.saldo -= cantidad;
@@ -37,6 +43,10 @@ public class CuentaAhorro {
         return this.saldo;
     }
 
+    /**
+     * Devuelve el saldo actual.
+     * * @return El total de dinero disponible.
+     */
     public double getSaldo() {
         return this.saldo;
     }
