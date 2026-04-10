@@ -10,11 +10,20 @@ public class CuentaAhorro {
     private double saldo;
     private String titular;
 
+    /**
+     * Constructor para inicializar la cuenta.
+     * * @param titular Nombre del dueño de la cuenta.
+     * @param saldoInicial Dinero con el que se empieza.
+     */
     public CuentaAhorro(String titular, double saldoInicial) {
         this.titular = titular;
         this.saldo = saldoInicial;
     }
 
+    /**
+     * Ingresa dinero en la cuenta.
+     * * @param cantidad Cuánto dinero quieres meter.
+     */
     public void ingresar(double cantidad) {
         if (cantidad > 0) {
             this.saldo += cantidad;
