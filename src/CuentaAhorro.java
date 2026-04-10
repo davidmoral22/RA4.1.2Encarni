@@ -51,6 +51,10 @@ public class CuentaAhorro {
         return this.saldo;
     }
 
+    /**
+     * Método para borrar el saldo.
+     * * @deprecated Este método ya no se usa, es mejor retirar todo el dinero.
+     */
     @Deprecated
     public void resetearCuenta() {
         this.saldo = 0;
