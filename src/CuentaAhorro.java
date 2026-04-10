@@ -1,3 +1,10 @@
+/**
+ * Clase que gestiona una cuenta bancaria de ahorros.
+ * * @author David Moral
+ * @version 1.0
+ * @since 2026-04-10
+ * @serial campo_saldo Descripción del saldo almacenado
+ */
 public class CuentaAhorro {
 
     private double saldo;
